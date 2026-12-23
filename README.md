@@ -13,8 +13,8 @@ Desenvolvedor Java · Spring Boot · React | Sistemas reais em produção | Resi
 ### 🧭 Sobre mim
 
 - 🎓 Concluindo Análise e Desenvolvimento de Sistemas na Unisinos (Porto Alegre): **TCC entregue em novembro de 2026**, formatura em dezembro de 2026.
-- 🏋️ Agora estou transformando o meu TCC, o **Gestão Academia**, em produto: um sistema completo para academias de pequeno porte, que pretendo começar a comercializar em breve.
-- 🚀 Tenho quatro sistemas no ar, usados por pessoas de verdade: do back-end ao front-end, deploy, backup e monitoramento.
+- 🏋️ Transformei o meu TCC em produto: o **[GymFiel](https://gymfiel.com.br/)**, sistema para academias de pequeno porte e personal trainers, já no ar com teste grátis de 14 dias.
+- 🚀 Tenho cinco sistemas no ar: do back-end ao front-end, deploy, backup e monitoramento.
 - 🌳 Na Residência em TIC (BRISA/Unisinos) desenvolvi o **back-end do ViewVerde**, portal de dados ambientais da Prefeitura de Esteio/RS, em equipe com daily, sprints, Jira e Confluence.
 - 💻 Minha base é Java e Spring Boot (Security, JPA, Flyway, Envers); nos projetos próprios faço também o front-end em React + TypeScript.
 - 🧪 Levo qualidade a sério: testes unitários e de integração (JUnit, Mockito, Testcontainers), cobertura com JaCoCo, CI no GitHub Actions, Conventional Commits e Gitleaks nos hooks.
@@ -25,6 +25,7 @@ Desenvolvedor Java · Spring Boot · React | Sistemas reais em produção | Resi
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| **[GymFiel](https://gymfiel.com.br/)** | Gestão para academias e personal trainers: matrículas, cobranças, agenda, fichas de treino e aviso de alunos com risco de abandono | Spring Boot · PostgreSQL · React · Docker · Oracle Cloud |
 | **[Bolão da Gurizada](https://bolaoloterias.duckdns.org/)** | Bolões de loteria entre amigos: cotas, PIX com QR Code gerado no sistema, resultados da Caixa conferidos automaticamente, ranking e notificações push | Spring Boot · PostgreSQL · React · Docker · Oracle Cloud |
 | **[ViewVerde](https://www.viewverde.com.br/)** | Portal público de dados ambientais de Esteio/RS (água, ar, arborização e bem-estar animal), com mapas e dashboards. Atuei no back-end | Spring Boot · PostgreSQL · Angular (equipe) |
 | **[Tri Legal - Vendas e Bolão](https://revenda-trilegal.onrender.com/)** | Revenda do título da semana com compra por Pix e painel do revendedor | Spring Boot · PostgreSQL · React · Render · Supabase |
@@ -32,17 +33,20 @@ Desenvolvedor Java · Spring Boot · React | Sistemas reais em produção | Resi
 
 ---
 
-### 🏋️ Em evolução: Gestão Academia
+### 🏋️ Do TCC ao produto: GymFiel
 
-Sistema web para academias de pequeno porte. Começou como TCC, foi avaliado em sessões de usabilidade com profissionais da área (nota SUS 97,5 e 100% das tarefas concluídas) e hoje está virando produto.
+Sistema de gestão para academias de pequeno porte e personal trainers. Nasceu como o meu TCC (Gestão Academia), foi avaliado em sessões de usabilidade com profissionais da área (nota SUS 97,5 e 100% das tarefas concluídas) e hoje está no ar em **[gymfiel.com.br](https://gymfiel.com.br/)**.
 
-- Planos, matrículas, cobranças e inadimplência, com cobrança pelo WhatsApp
-- Check-in pelo aluno ou pela recepção, bloqueado para matrícula vencida ou pagamento em atraso
-- Avaliação física (IMC, relação cintura-quadril, % de gordura por dobras) e anamnese com PAR-Q e LGPD
-- **Previsão de risco de abandono** dos alunos por regras ponderadas, com o motivo de cada um
-- **Novo:** catálogo de exercícios com foto do aparelho e fichas de treino montadas pelo instrutor, com "meu treino" para o aluno
+- **Risco de abandono** de 0 a 100, com os motivos de cada aluno e a mensagem pronta para chamar no WhatsApp
+- Duas edições: academia, com check-in e equipe, e personal trainer, com agenda e mensalidade pelos dias de treino e valor da aula
+- Planos, matrículas, cobranças e lista de inadimplentes
+- Agenda com horários fixos que viram sessões, sem conflito de horário, e pedidos do aluno para remarcar ou cancelar
+- Fichas de treino com foto do aparelho, anamnese com PAR-Q e avaliação física com fotos de antes e depois
+- Área do aluno no celular, com conquistas, ranking opcional e avatar
+- Vários clientes no mesmo sistema, com os dados de cada conta isolados e perfis de acesso montados pelo dono
+- Mais de mil testes automatizados
 
-`Java 25` `Spring Boot 4` `Spring Security (JWT)` `PostgreSQL` `Flyway` `MapStruct` `React 19` `TypeScript` `Mantine` `Docker` `GitHub Actions`
+`Java 25` `Spring Boot 4` `Spring Security (JWT)` `PostgreSQL` `Flyway` `MapStruct` `Testcontainers` `React 19` `TypeScript` `Mantine` `Docker` `Caddy` `Oracle Cloud` `GitHub Actions`
 
 ---
 
